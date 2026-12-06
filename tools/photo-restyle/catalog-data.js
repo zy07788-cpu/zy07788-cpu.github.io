@@ -1,6 +1,6 @@
 window.PHOTO_RESTYLE_CATALOG = {
   "title": "照片转绘",
-  "sourceRevision": "87bf9bba6e99ebc362155fe5d2ecdbe15f029ca0f33c67ae3ce4e165fc8baa05",
+  "sourceRevision": "3be8cdfb9211ab8c83b00afcc6c2acd653de94e469ae1a070565a287a17d9283",
   "presets": [
     {
       "id": "oil-impasto",
